@@ -28,7 +28,7 @@
             <form id="formularioCNPJ">
                 <h1 class="section-title">Solicitação de e-CNPJ A1</h1>
 
-                <p style="font-size: 18px; color: black; margin-bottom: 10px;">
+                <p style="font-size: 18px; color: white; margin-bottom: 10px;">
                     Preencha o formulário abaixo para agendar seu e-CNPJ A1 em formato arquivo.
                 </p>
 
@@ -63,6 +63,16 @@
                     <input type="text" class="form-control" id="cnpj" placeholder="Digite seu CNPJ" required>
                 </div>
 
+                <p style="font-size: 18px; color: white; margin-bottom: 10px;" >Escolha o tipo de atendimento:</p>
+
+                <select id="atendimento" name="atendimento">
+                    <option value="">Escolha o atendimento</option>
+                    <option value="presencial">Presencial</option>
+                    <option value="remoto">Remoto</option>
+                </select>
+
+                <br><br>
+
                 <button type="submit" class="btn btn-primary">Enviar Solicitação</button>
             </form>
         </div>
@@ -74,9 +84,9 @@
             <div class="footer-section">
                 <h3>Contato</h3>
                 <div class="footer-contact">
-                    <p>📧 <a href="mailto:contato@brigadeirogourmet.com">contato@brigadeirogourmet.com</a></p>
-                    <p>📱 <a href="https://wa.me/5511999999999">(11) 99999-9999</a></p>
-                    <p>☎️ <a href="tel:+551133333333">(11) 3333-3333</a></p>
+                    <p>📧 <a href="mailto:vendas@capretecnologia.com.br">vendas@capretecnologia.com.br</a></p>
+                    <p>📱 <a href="https://wa.me/5519997262283">(19) 99726-2283</a></p>
+                    <p>☎️ <a href="tel:+551935848903">(19) 3584-8903</a></p>
                 </div>
             </div>
 
@@ -113,10 +123,11 @@
         const telefone = document.getElementById("telefone").value;
         const cpf = document.getElementById("cpf").value;
         const cnpj = document.getElementById("cnpj").value;
+        const atendimento = document.getElementById("atendimento").value;
 
         // Número da empresa
         // Coloque no formato internacional sem espaços
-        const numeroWhatsApp = "5519996731765";
+        const numeroWhatsApp = "5519997262283";
 
         // Mensagem
         const mensagem =
@@ -127,7 +138,8 @@
         📧 E-mail: ${email}
         📱 Telefone: ${telefone}
         🪪 CPF: ${cpf}
-        🏢 CNPJ: ${cnpj}`;
+        🏢 CNPJ: ${cnpj};
+        📌 Tipo de atendimento: ${atendimento}`;
 
         // Codifica a mensagem para URL
         const mensagemFormatada = encodeURIComponent(mensagem);

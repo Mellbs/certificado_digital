@@ -148,7 +148,7 @@ main {
 .section-title {
     font-size: 36px;
 
-    color: black;
+    color: white;
 
     margin-bottom: 25px;
 
@@ -160,7 +160,7 @@ label {
 
     margin-bottom: 5px;
 
-    color: white;
+    color: rgb(200, 238, 255);
 
     font-size: 16px;
     font-weight: bold;
@@ -265,7 +265,7 @@ footer {
 }
 
 .footer-section h3 {
-    color: black;
+    color: white;
 
     font-size: 18px;
     font-weight: bold;
